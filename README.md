@@ -1,6 +1,6 @@
 # pokemon-pwa
 
-Demo: https://pokeapi-pokemon.netlify.app/login
+Demo: https://pokeapi-pokemon.netlify.app
 
 ------------------
 - Usuario: jcardozo
